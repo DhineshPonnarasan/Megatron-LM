@@ -11,7 +11,8 @@ A norm is built through a ``torch_norm.LayerNormBuilder``,
 
 * ``torch_norm`` -- the builder protocols, ``WrappedTorchNorm`` (PyTorch LayerNorm and
   RMSNorm) and ``L2Norm``.
-* ``fused_layer_norm`` -- Apex's fused LayerNorm, ``FusedLayerNorm``.
+* ``fused_layer_norm`` -- Apex's fused LayerNorm, ``FusedLayerNorm``, with a
+  PyTorch ``layer_norm`` fallback when Apex kernels are unavailable.
 * ``liger_norm`` -- optional Liger RMSNorm, ``LigerRMSNorm``.
 * ``backends`` -- ``get_norm_module_spec``, the norm module a spec names for a backend.
 
